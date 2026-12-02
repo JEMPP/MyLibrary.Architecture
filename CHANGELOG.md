@@ -1,4 +1,4 @@
-# Changelog
+﻿# Changelog
 
 ## Unreleased
 
@@ -123,5 +123,30 @@ Planned
   - Beispiele: `AddMyLibraryDataAccess()`, `AddMyLibraryCore()`
 
 - Architekturprompt, Standards, Prozesse und Templates an die neuen Konventionen angepasst.
+
+---
+
+## v1.5.1
+
+2026-12-02  Standardisierung der Zeichencodierung
+
+### Changed
+
+- Verbindliche Zeichencodierung für neue und bearbeitete Dateien festgelegt:
+  C# (`.cs`), Razor (`.razor`, `.cshtml`), Markdown (`.md`), SQL (`.sql`)
+  und PowerShell (`.ps1`, `.psm1`, `.psd1`) verwenden UTF-8 mit BOM.
+- JSON, YAML und plattformübergreifende Shell-Skripte (auch ohne Dateiendung)
+  verwenden weiterhin UTF-8 ohne BOM.
+- EditorConfig-Vorgaben im Development Standard dokumentiert: `charset = utf-8`
+  als Vorgabe und `charset = utf-8-bom` für die genannten Dateitypen.
+- Hintergrund ist die zuverlässige UTF-8-Erkennung bei der regelmäßigen Nutzung
+  von Windows PowerShell 5.1, insbesondere bei Umlauten und Nicht-ASCII-Zeichen.
+- Codierungsanpassungen beschränken sich auf neue oder bereits geänderte Dateien;
+  Inhalt und Zeilenenden bleiben erhalten. Keine flächendeckende Bestandskonvertierung.
+
+### Added
+
+- [Release Notes zu v1.5.1](docs/releases/v1.5.1.md) mit Codierungsregeln,
+  Ausnahmen, EditorConfig-Vorgaben und Hinweisen zur Anwendung.
 
 ---

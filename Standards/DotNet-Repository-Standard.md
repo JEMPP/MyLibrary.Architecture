@@ -1,4 +1,4 @@
-# .NET Repository Standard
+﻿# .NET Repository Standard
 
 Dieser Standard ist verbindlich für **neue** .NET-Repositories der MyLibrary-Familie:
 Bibliotheken, Anwendungen, Services, Worker, APIs und Konsolenanwendungen.
@@ -39,6 +39,8 @@ dieser Regel migriert werden. Historische Releaseinformationen bleiben erhalten.
   [GitIgnoreTemplate](../Templates/GitIgnoreTemplate.md) ausgeschlossen.
 - `.editorconfig` und `Directory.Build.props` sind keine generellen Pflichtdateien.
   Sie werden bei einem konkreten Bedarf ergänzt.
+  Für `.editorconfig` und alle neu angelegten oder bearbeiteten Dateien gilt die
+  [Zeichencodierungskonvention des Development Standards](Development-Standard.md#zeichencodierung).
 
 ## Solutionformat und Tooling
 

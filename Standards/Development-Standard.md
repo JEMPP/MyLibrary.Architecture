@@ -1,4 +1,4 @@
-# Development Standard
+﻿# Development Standard
 
 Version: 1.0
 
@@ -425,6 +425,44 @@ public class EmailService
 ```
 
 Öffentliche Methoden werden dokumentiert.
+
+---
+
+# Zeichencodierung
+
+Aufgrund der regelmäßigen Verwendung von Windows PowerShell 5.1 gilt für neu
+angelegte und bearbeitete Dateien verbindlich folgende Zeichencodierung:
+
+| Dateitypen | Zeichencodierung |
+| --- | --- |
+| C# (`.cs`) | UTF-8 mit BOM |
+| Razor (`.razor`, `.cshtml`) | UTF-8 mit BOM |
+| Markdown (`.md`) | UTF-8 mit BOM |
+| SQL (`.sql`) | UTF-8 mit BOM |
+| PowerShell (`.ps1`, `.psm1`, `.psd1`) | UTF-8 mit BOM |
+| JSON (`.json`), YAML (`.yaml`, `.yml`) | UTF-8 ohne BOM |
+| Plattformübergreifende Shell-Skripte (auch ohne Dateiendung) | UTF-8 ohne BOM |
+
+Die BOM ermöglicht Windows PowerShell 5.1 die zuverlässige Erkennung von UTF-8,
+insbesondere bei Umlauten und anderen Nicht-ASCII-Zeichen. Bei Schreiboperationen
+ist die Codierung ausdrücklich festzulegen; die Standardcodierung von PowerShell
+kann je nach Version und Befehl abweichen.
+
+Vorhandene `.editorconfig`-Dateien und entsprechende Vorlagen müssen diese Regeln
+abbilden. Die folgenden Charset-Einträge sind in die bestehende Konfiguration zu
+integrieren; spezifischere Abschnitte dürfen ihnen nicht widersprechen:
+
+```editorconfig
+[*]
+charset = utf-8
+
+[*.{cs,razor,cshtml,md,sql,ps1,psm1,psd1}]
+charset = utf-8-bom
+```
+
+Bei Codierungsanpassungen bleiben Inhalt und vorhandene Zeilenenden erhalten.
+Nur im aktuellen Arbeitsstand neu erstellte oder geänderte Dateien werden
+angepasst; unveränderte Bestandsdateien werden nicht flächendeckend konvertiert.
 
 ---
 
