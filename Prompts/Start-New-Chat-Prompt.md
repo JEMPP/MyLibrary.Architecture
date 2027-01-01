@@ -1,4 +1,4 @@
-Bitte arbeite auf Basis der hochgeladenen aktuellen Solution und der Datei PROJECT_SUMMARY_<yyyyMMdd>.md.
+﻿Bitte arbeite auf Basis der hochgeladenen aktuellen Solution und der Datei PROJECT_SUMMARY_<yyyyMMdd>.md.
 
 ## Vorgehen:
 
@@ -19,6 +19,12 @@ Bitte arbeite auf Basis der hochgeladenen aktuellen Solution und der Datei PROJE
    - Versionshistorie analog iOrga
    - appsettings/Secrets
    - Produktions-Readiness für IIS
+
+Bei einer Blazor-Bestandsanalyse die
+[Ressourcenversionierung](../Standards/Blazor-Asset-Versioning.md) prüfen.
+Abweichungen dokumentieren und nur auf ausdrücklichen Auftrag umstellen.
+Bei Release-Vorbereitung und Deployment die [Blazor-Prüfpunkte](../Standards/Release-Checklist.md#blazor-ressourcen-bei-release-und-deployment)
+für Versionsstand, HTTP-Auslieferung und Browser-Cache berücksichtigen.
 
 ## Beginne mit:
 - kurzer Architekturprüfung,

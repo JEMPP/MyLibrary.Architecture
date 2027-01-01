@@ -1,4 +1,4 @@
-# Review Library Process
+﻿# Review Library Process
 
 Version: 1.0
 
@@ -205,6 +205,8 @@ Falls vorhanden prüfen:
 * Trennung von Logik und Darstellung
 * generische Verwendbarkeit
 * projektspezifische Abhängigkeiten
+* bei Webressourcen die [optionale Hostversion](../Standards/Razor-Class-Library-Standard.md#statische-webressourcen)
+  und Nachweise für den Betrieb ohne Kaskade
 
 ---
 

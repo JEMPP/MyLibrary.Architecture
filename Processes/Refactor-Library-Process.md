@@ -1,4 +1,4 @@
-# Refactor Library Process
+﻿# Refactor Library Process
 
 Version: 1.0
 
@@ -268,6 +268,8 @@ Prüfen:
 * Komponenten generisch?
 * keine projektspezifischen URLs?
 * keine Kundennamen?
+* Bei Webressourcen Abweichungen von der [Ressourcenversionierung](../Standards/Blazor-Asset-Versioning.md)
+  bewertet und die Abwärtskompatibilität bei beauftragten Änderungen geprüft?
 * Logik in Services?
 
 ---

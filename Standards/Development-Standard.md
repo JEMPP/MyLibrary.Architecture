@@ -373,6 +373,11 @@ Neue nutzerseitige Blazor-Anwendungen folgen dem
 [Blazor-App-Template](../Templates/BlazorAppTemplate.md), einschließlich Beschreibung,
 Hilfe, versionierter Release Notes und einer Informationsseite mit Navigation.
 
+Für neue Blazor-Anwendungen mit serverseitig erzeugtem HTML und eigener Version
+gilt die [automatische Ressourcenversionierung](Blazor-Asset-Versioning.md).
+Bei Bestandsanalysen sind Lücken als Architekturabweichung zu dokumentieren.
+Die Umstellung erfolgt nur im ausdrücklich beauftragten Änderungsumfang.
+
 Wiederverwendbare Blazor-Komponenten in Bibliotheken sollen generisch entwickelt werden.
 
 Beispiel:
@@ -565,3 +570,10 @@ Vor jedem Commit prüfen:
 * Wird Dependency Injection verwendet?
 * Wird ILogger<T> verwendet?
 * Werden Standards eingehalten?
+
+Für betroffene Blazor-Hosts zusätzlich die
+[Entscheidungstabelle](Blazor-Asset-Versioning.md#entscheidungstabelle) anwenden.
+
+- [ ] Anwendungsversion zentral konfiguriert und an betroffene Komponentenbibliotheken weitergegeben.
+- [ ] Keine zufälligen oder pro Aufruf wechselnden Versionsparameter.
+- [ ] Keine globale Cache-Deaktivierung für statische Dateien.

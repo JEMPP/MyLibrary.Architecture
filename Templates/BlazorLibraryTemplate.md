@@ -1,4 +1,4 @@
-# Blazor Library Template
+﻿# Blazor Library Template
 
 Für neue .NET-Repositories gilt verbindlich der
 [.NET Repository Standard](../Standards/DotNet-Repository-Standard.md):
@@ -319,6 +319,10 @@ images
 
 JavaScript wird nur verwendet wenn Blazor alleine nicht ausreicht.
 
+Bei eigenen Webressourcen die [optionale Ressourcenversionierung](../Standards/Blazor-Asset-Versioning.md#dynamische-javascript-module)
+für stabile Modulpfade und nachgeladene Skripte einplanen. Den Integrationsweg
+für den Host in der README erläutern.
+
 Bevorzugt:
 
 ```text
@@ -465,3 +469,4 @@ Vor dem ersten Release prüfen:
 * Existieren Tests?
 * Existiert eine README?
 * Ist die Bibliothek NuGet-fähig?
+* Funktionieren vorhandene Webressourcen mit und ohne Versionskaskade sowie unter dem Basispfad des Hosts?

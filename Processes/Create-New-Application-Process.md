@@ -1,4 +1,4 @@
-# Create New Application Process
+﻿# Create New Application Process
 
 Dieser Prozess gilt für neue .NET-Anwendungen, Blazor-Apps, APIs, Worker, Services
 und Konsolenanwendungen. Grundlage sind [Architecture AI Prompt](../Architecture-AI-Prompt.md),
@@ -23,6 +23,9 @@ und Konsolenanwendungen. Grundlage sind [Architecture AI Prompt](../Architecture
 6. DI, Konfiguration und benötigte Bibliotheken einbinden. Logik außerhalb der UI
    implementieren und im separaten Testprojekt prüfen. Für einen Grundstand
    wenige aussagekräftige Smoke-/Integrationstests bereitstellen.
+   Bei Blazor mit serverseitig erzeugtem HTML und eigener Anwendungsversion
+   bereits hier die [Ressourcenversionierung](../Standards/Blazor-Asset-Versioning.md)
+   für Host und verwendete Webkomponenten einrichten.
 7. Bei nutzerseitigen Blazor-Apps das Informationsmuster aus dem Blazor-App-Template
    vollständig umsetzen: Beschreibung, Hilfe, versionierte Release Notes,
    Informationsseite, Navigation und konsistente Anwendungsmetadaten.

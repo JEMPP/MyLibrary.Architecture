@@ -1,4 +1,4 @@
-# Create New Library Process
+﻿# Create New Library Process
 
 Für neue .NET-Repositories gilt verbindlich der
 [.NET Repository Standard](../Standards/DotNet-Repository-Standard.md):
@@ -371,6 +371,8 @@ Vor dem ersten Commit prüfen:
 * Naming Conventions eingehalten?
 * Interfaces vorhanden?
 * DI vorbereitet?
+* Bei Webkomponenten mit eigenen Ressourcen die
+  [optionale Hostversion](../Standards/Razor-Class-Library-Standard.md#statische-webressourcen) berücksichtigt?
 * Logging vorbereitet?
 * Tests vorhanden?
 * README vorhanden?

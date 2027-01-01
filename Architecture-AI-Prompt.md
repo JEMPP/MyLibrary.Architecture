@@ -1,4 +1,4 @@
-# Architecture AI Prompt
+﻿# Architecture AI Prompt
 
 Version: 1.0
 
@@ -357,6 +357,17 @@ Pflicht sind `wwwroot/about.md`, `wwwroot/help.md` und
 `wwwroot/release-notes/v<Version>.md` innerhalb des Produktivprojekts sowie eine
 über die Navigation erreichbare Informationsseite mit Beschreibung, Hilfe und
 Versionshistorie nach dem Urlaub-Muster. App-spezifische Namen sind im Host erlaubt.
+
+Setze bei neuen Blazor-Apps mit serverseitig erzeugtem HTML und eigener Version
+die [Ressourcenversionierung](Standards/Blazor-Asset-Versioning.md) ab Projektanlage um.
+Verwende `Application:Version` und `AssetVersioning.WithVersion` für stabile lokale
+CSS- und JavaScript-Pfade einschließlich CSS-Isolation und Modulimporten sowie
+für Anwendungssymbole und releaseabhängige Bilder. Gib die Version über
+`MyLibrary.AssetVersion` an betroffene Komponenten weiter. Diese müssen auch
+ohne Kaskade funktionieren. Erhalte Fingerprinting und prüfe feste Framework-Pfade
+und initiales HTML auf Revalidierung. Prüfe beim Release die Versionskonsistenz
+und den Wechsel im Browser mit gefülltem Cache. Dokumentiere Lücken im Bestand
+als Architekturabweichung. Stelle nur bei ausdrücklichem Änderungsauftrag um.
 
 Für wiederverwendbare UI-Komponenten bevorzugt:
 

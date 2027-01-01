@@ -1,4 +1,4 @@
-# Refactor Library Prompt
+﻿# Refactor Library Prompt
 
 ## Architekturreferenz
 
@@ -208,6 +208,11 @@ Falls Blazor-Komponenten vorhanden sind:
 * keine Kundennamen
 * Logik in Services auslagern
 * Parameter oder JSON für Konfiguration verwenden
+
+Bei Webressourcen prüfe die [Ressourcenversionierung](../Standards/Blazor-Asset-Versioning.md)
+einschließlich dynamischer Importe, Fingerprinting und Verhalten ohne
+Hostversion. Dokumentiere Lücken als Architekturabweichung und bewerte die
+Auswirkungen auf bestehende Hosts. Ändere nur ausdrücklich beauftragte Teile.
 
 Falls Komponenten `@page` verwenden, muss geprüft werden:
 

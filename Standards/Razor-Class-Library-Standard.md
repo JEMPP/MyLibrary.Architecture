@@ -1,4 +1,4 @@
-# Razor Class Library Standard
+﻿# Razor Class Library Standard
 
 Für neue .NET-Repositories gilt verbindlich der
 [.NET Repository Standard](../Standards/DotNet-Repository-Standard.md):
@@ -54,6 +54,16 @@ Keine Fachlogik.
 
 * Unit Tests
 * Integration Tests
+
+## Statische Webressourcen
+
+Für Komponenten mit eigenen Webressourcen gilt der
+[Blazor-Standard zur Ressourcenversionierung](Blazor-Asset-Versioning.md).
+Der Host aktiviert die Versionierung. Betroffene Komponenten empfangen
+`MyLibrary.AssetVersion` optional als `string?` und verwenden für stabile
+Modulpfade `AssetVersioning.WithVersion`. Ohne Angabe bleiben die bisherigen
+Pfade gültig. Keine konkrete Hostkonfiguration voraussetzen. Abhängige Importe
+und das Fingerprinting isolierter Styles im Host prüfen.
 
 ## Routing
 

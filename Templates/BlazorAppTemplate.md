@@ -1,4 +1,4 @@
-# Blazor Application Template
+﻿# Blazor Application Template
 
 Verbindliche Vorlage für neue nutzerseitige Blazor-Anwendungen. Für wiederverwendbare
 UI-Bibliotheken gilt stattdessen das [Blazor Library Template](BlazorLibraryTemplate.md).
@@ -120,6 +120,21 @@ App-Name, Projektversion, Anwendungsmetadaten, Changelog und Release Notes müss
 übereinstimmen. Repository-Dokumentation bleibt im Root; die Markdown-Dateien
 im Webroot sind nutzerseitige Inhalte und enthalten keine Secrets oder Betriebsdetails.
 Release Notes folgen der [Release Checklist](../Standards/Release-Checklist.md).
+
+## Statische Webressourcen
+
+Bei serverseitig erzeugtem HTML und eigener Anwendungsversion ist die
+[Ressourcenversionierung](../Standards/Blazor-Asset-Versioning.md) ab Projektanlage
+verbindlich. Die obige Registrierung liefert bereits `Application:Version`.
+Die folgenden Punkte gelten für tatsächlich verwendete Ressourcen mit stabilen
+Dateinamen. Vorhandenes Fingerprinting beibehalten.
+
+- [ ] `App.razor` verwendet `AssetVersioning.WithVersion` für eigene Stylesheets
+  und das einmal eingebundene `{AssemblyName}.styles.css`.
+- [ ] Eigene Skripte und dynamische JavaScript-Module sind berücksichtigt.
+- [ ] Favicon, Navigationssymbol und weitere releaseabhängige Bilder sind versioniert.
+- [ ] `Routes.razor` stellt bei Interactive Server die benannte Kaskade
+  `MyLibrary.AssetVersion` innerhalb der Rendergrenze für betroffene RCLs bereit.
 
 ## Prüfung
 

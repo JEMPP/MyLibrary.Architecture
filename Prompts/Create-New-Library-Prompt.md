@@ -1,4 +1,4 @@
-# Create New Library Prompt
+﻿# Create New Library Prompt
 
 Für neue .NET-Repositories gilt verbindlich der
 [.NET Repository Standard](../Standards/DotNet-Repository-Standard.md):
@@ -169,6 +169,10 @@ Falls die Bibliothek Blazor-Komponenten enthält:
 * keine projektspezifischen URLs verwenden
 * keine Kundennamen verwenden
 * Konfiguration über Parameter oder JSON
+* Nur für Bibliotheken mit Webressourcen die
+  [Ressourcenversionierung](../Standards/Blazor-Asset-Versioning.md) berücksichtigen.
+  Die Hostversion über `MyLibrary.AssetVersion` optional empfangen, stabile
+  Modulpfade versionieren und das Verhalten mit und ohne Kaskade testen.
 
 ---
 

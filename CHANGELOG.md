@@ -150,3 +150,24 @@ Planned
   Ausnahmen, EditorConfig-Vorgaben und Hinweisen zur Anwendung.
 
 ---
+
+## v1.6.0
+
+2027-01-01  Automatische Ressourcenversionierung für Blazor-Anwendungen
+
+### Added
+
+- Verbindlicher Standard für Cache Busting in neuen Blazor-Anwendungen
+  mit serverseitig erzeugtem HTML und eigener Anwendungsversion.
+- Entscheidungstabelle für statische Ressourcen und HTTP-Revalidierung.
+- Implementierungsbeispiele für Hostanwendungen und Komponentenbibliotheken.
+- Browserregressionstest für Versionswechsel mit bestehendem Cache.
+- [Release Notes zu v1.6.0](docs/releases/v1.6.0.md).
+
+### Changed
+
+- Architektur-Prompt und projektspezifische KI-Prompts erweitert.
+- Entwicklungs-, Review- und Refactoring-Prozesse ergänzt.
+- Blazor-Anwendungs- und Bibliotheksvorlagen aktualisiert.
+- Entwicklungs-, Repository- und Teststandards erweitert.
+- Release-Checkliste um Publish- und Deployment-Prüfungen ergänzt.

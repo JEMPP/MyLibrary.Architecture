@@ -1,4 +1,4 @@
-# Gather Requirements Prompt
+﻿# Gather Requirements Prompt
 
 ## Architekturreferenz
 
@@ -68,6 +68,11 @@ Berücksichtige bei den Fragen:
 * Dependency Injection
 
 sofern relevant.
+
+Kläre bei Blazor mit Webressourcen das Hostingmodell, die Anwendungsversion
+und gegebenenfalls Unterpfade oder Offline-Betrieb. Berücksichtige im
+[Geltungsbereich der Ressourcenversionierung](../Standards/Blazor-Asset-Versioning.md#geltungsbereich)
+den regulären Aufruf nach dem Versionswechsel mit gefülltem Cache als Abnahmekriterium.
 
 ---
 

@@ -1,4 +1,4 @@
-# Release Checklist
+﻿# Release Checklist
 
 Diese Checkliste definiert den Standard für Releases aller MyLibrary-Anwendungen und -Bibliotheken.
 
@@ -188,6 +188,36 @@ muss erfolgreich sein.
 
 ---
 
+# Blazor-Ressourcen bei Release und Deployment
+
+Für Hosts im [Geltungsbereich der Ressourcenversionierung](Blazor-Asset-Versioning.md#geltungsbereich)
+die folgenden Punkte prüfen. Bei Bestandsanwendungen Abweichungen dokumentieren
+und nur im beauftragten Umfang beheben. Die Prüfschritte erteilen keinen
+Auftrag zum Publish oder Deployment.
+
+## Release-Vorbereitung und Publish
+
+- [ ] `Application:Version` für den Release aktualisiert und mit Release Notes,
+  Projektversion und `Application:ReleaseDate` abgeglichen.
+- [ ] Mit den endgültigen Metadaten die [Einbindungen im Host](../Templates/BlazorAppTemplate.md#statische-webressourcen)
+  und die Version der Komponentenbibliothek geprüft.
+- [ ] Bei einem Publish stimmen Anwendungsversion, Bibliotheksstand, Stylesheets,
+  JavaScript-Module und Symbole im Zielverzeichnis mit dem Release überein.
+- [ ] CSS-Importe lassen sich auflösen und fingerprintete Bundles funktionieren weiterhin.
+- [ ] Versionswechsel mit gefülltem Cache im isolierten Testhost geprüft.
+
+## Prüfung nach dem Deployment
+
+- [ ] Installierte Ressourcen mit dem Publish verglichen und über HTTP abgerufen.
+  Keine fehlenden CSS- oder JavaScript-Dateien.
+- [ ] Initiales HTML enthält aktuelle URLs. Stabile Framework-Ressourcen sind
+  auf geeignete Revalidierung geprüft.
+- [ ] [Versionswechsel mit bestehendem Browser-Cache](Blazor-Asset-Versioning.md#browserregressionstest)
+  unter derselben Origin geprüft.
+- [ ] Darstellung und Bedienung beim regulären Aufruf ohne Strg+F5 korrekt.
+
+---
+
 # Qualitätsprüfung
 
 Vor dem Release prüfen:
@@ -282,7 +312,8 @@ Die folgenden Schritte sind in dieser Reihenfolge durchzuführen:
 3. Tests erfolgreich
 4. Release Notes aktualisieren
 5. Version aktualisieren
-6. ReleaseDate aktualisieren
+6. ReleaseDate aktualisieren und bei betroffenen Blazor-Hosts vor dem Commit
+   die [Release-Prüfung mit den endgültigen Metadaten](#release-vorbereitung-und-publish) durchführen
 7. Release-Änderungen committen
 8. Release-Tag erstellen
 9. Änderungen und Tag pushen

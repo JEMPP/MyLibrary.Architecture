@@ -1,4 +1,4 @@
-# MyLibrary.Architecture
+﻿# MyLibrary.Architecture
 
 Dieses Repository definiert die Architektur-, Entwicklungs-, Test-, Sicherheits-, GitHub- und Prozessmodellierungsstandards für alle Projekte der **MyLibrary-Familie**.
 
@@ -38,6 +38,9 @@ MyLibrary.Architecture
 ├─ Standards
 │  ├─ DotNet-Repository-Standard.md
 │  ├─ Development-Standard.md
+│  ├─ Blazor-Asset-Versioning.md
+│  ├─ Razor-Class-Library-Standard.md
+│  ├─ Release-Checklist.md
 │  ├─ Naming-Conventions.md
 │  ├─ GitHub-Standards.md
 │  ├─ Security-Standards.md
@@ -45,6 +48,7 @@ MyLibrary.Architecture
 │
 ├─ Templates
 │  ├─ BlazorAppTemplate.md
+│  ├─ BlazorLibraryTemplate.md
 │  ├─ ReadmeTemplate.md
 │  ├─ GitIgnoreTemplate.md
 │  └─ LibraryStructure.md
@@ -59,7 +63,10 @@ MyLibrary.Architecture
 | Dokument                       | Beschreibung                                                            |
 | ------------------------------ | ----------------------------------------------------------------------- |
 | [DotNet-Repository-Standard.md](Standards/DotNet-Repository-Standard.md) | Verbindliche Struktur neuer .NET-Repositories |
-| Development-Standard.md        | Allgemeine Entwicklungsrichtlinien                                      |
+| [Development-Standard.md](Standards/Development-Standard.md) | Allgemeine Entwicklungsrichtlinien |
+| [Blazor-Asset-Versioning.md](Standards/Blazor-Asset-Versioning.md) | Cache Busting für aktuelle Stylesheets, Skripte und Symbole beim ersten Aufruf nach einem Release |
+| [Razor-Class-Library-Standard.md](Standards/Razor-Class-Library-Standard.md) | Wiederverwendbare Blazor-Komponenten in den Host einbinden |
+| [Release-Checklist.md](Standards/Release-Checklist.md) | Version, Release Notes und Auslieferung prüfen |
 | Naming-Conventions.md          | Namenskonventionen für Projekte und Code                                |
 | GitHub-Standards.md            | GitHub-, Git- und Branching-Standards                                   |
 | Security-Standards.md          | Umgang mit Geheimnissen und Sicherheit                                  |
@@ -116,6 +123,9 @@ Für Anwendungen siehe [Erstellungsprozess](Processes/Create-New-Application-Pro
 und [Blazor-App-Template](Templates/BlazorAppTemplate.md). Nutzerseitige Blazor-Apps
 enthalten Beschreibung, Hilfe und versionierte Release Notes im Projekt-Webroot
 und eine über die Navigation erreichbare Informationsseite.
+Für neue Blazor-Apps mit serverseitig erzeugtem HTML und eigener Anwendungsversion
+ist die [Ressourcenversionierung](Standards/Blazor-Asset-Versioning.md) ab
+Projektanlage verbindlich.
 
 Für jede neue Bibliothek wird folgendes Schema verwendet:
 

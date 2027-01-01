@@ -1,4 +1,4 @@
-# Testing Standards
+﻿# Testing Standards
 
 Version: 1.0
 
@@ -243,7 +243,10 @@ Nicht priorisiert:
 * Layouts
 * Bootstrap-Klassen
 
-Diese werden manuell geprüft.
+Die Darstellung wird manuell geprüft. Für die Auslieferung von Blazor-Ressourcen
+gelten zusätzlich die [Integrations- und Browsertests zur Ressourcenversionierung](Blazor-Asset-Versioning.md#tests).
+Die URL-Regeln testet die Bibliothek zentral. Der Host prüft die erzeugten URLs,
+den Modulimport und die tatsächlich angewendeten Styles beim Versionswechsel.
 
 ---
 
@@ -453,3 +456,4 @@ Vor jedem Commit prüfen:
 * Ist Arrange / Act / Assert eingehalten?
 * Werden keine produktiven Systeme verwendet?
 * Sind die Tests verständlich lesbar?
+* Sind bei relevanten Blazor-Änderungen Basis-URL, Versionsweitergabe und eindeutige Ressourceneinbindungen geprüft?

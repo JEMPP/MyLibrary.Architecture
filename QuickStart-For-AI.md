@@ -1,4 +1,4 @@
-# Quick Start For AI
+﻿# Quick Start For AI
 
 Version: 1.0
 
@@ -138,6 +138,9 @@ Für Blazor-Apps, APIs, Worker und Konsolenanwendungen verwenden:
 > bei Blazor Templates/BlazorAppTemplate.md. Solution als .slnx im Root,
 > Produktiv- und Testprojekt in eigenen Unterordnern, xUnit-Testprojekt
 > <Produktivprojekt>.Tests und Repository-Dokumentation im Root vorsehen.
+> Bei Blazor mit serverseitigem HTML und eigener Anwendungsversion von Beginn an
+> die [Ressourcenversionierung](Standards/Blazor-Asset-Versioning.md) umsetzen
+> und den Versionswechsel mit gefülltem Browser-Cache prüfen.
 
 ---
 

@@ -1,4 +1,4 @@
-# Review Library Prompt
+﻿# Review Library Prompt
 
 ## Architekturreferenz
 
@@ -87,6 +87,12 @@ Prüfe insbesondere:
 * Testing Standards
 * Naming Conventions
 * GitHub Standards
+
+Bei Bibliotheken mit Webressourcen prüfe zusätzlich die
+[Ressourcenversionierung](../Standards/Blazor-Asset-Versioning.md).
+Bewerte die optionale Übernahme der Hostversion, die Importpfade und die
+Abwärtskompatibilität ohne Kaskade. Dokumentiere Abweichungen und fehlende
+Nachweise, etwa für den Versionswechsel mit gefülltem Browser-Cache.
 
 ---
 

@@ -85,6 +85,8 @@ Nutzerseitige Blazor-Anwendungen folgen verbindlich dem
 `wwwroot/about.md`, `wwwroot/help.md`, `wwwroot/release-notes/v<Version>.md`
 innerhalb des Produktivprojekts und einer über die Navigation erreichbaren
 Informationsseite mit Beschreibung, Hilfe und Versionshistorie.
+Bei serverseitig erzeugtem HTML und eigener Anwendungsversion gehört die
+[Ressourcenversionierung](Blazor-Asset-Versioning.md) zum Grundstand neuer Blazor-Anwendungen.
 
 ## Abschlussprüfung
 
